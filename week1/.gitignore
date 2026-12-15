@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-.ipynb_checkpoints/
-.pytest_cache/
-*.pt
-*.pth
-.DS_Store
